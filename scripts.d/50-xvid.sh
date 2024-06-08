@@ -5,7 +5,8 @@ SCRIPT_REV="2204"
 
 ffbuild_enabled() {
     [[ $VARIANT == lgpl* ]] && return -1
-    return 0
+	# Temporarily disable due to downloading failure.
+    return -1
 }
 
 ffbuild_dockerdl() {
